@@ -5,7 +5,7 @@ description: Generate a Statement of Work (SOW) for a client engagement. Use whe
 # Generate SOW
 
 ## Context
-Before executing, use the bundled reference.md file in this skill's directory — find it by running `find /sessions -name "reference.md" -path "*/skills/generate-sow/*" 2>/dev/null | head -1` — it contains all required KB content. The files embedded in reference.md are:
+Before executing, read `reference.md` in this skill's folder, next to this file — it contains all required KB content. (If the folder isn't where you are working, as in an installed Claude Cowork plugin, find it with `find /sessions -name "reference.md" -path "*/skills/generate-sow/*" 2>/dev/null | head -1`.) The files embedded in reference.md are:
 - `legal/templates/sow.md` — the SOW template (covers both project-based and retainer engagements)
 - `legal/defaults.md` — standard contractual terms (review acceptance window, revision rounds)
 - `services/pricing.md` — pricing ranges, payment structure rules, hourly rates, and retainer tier details

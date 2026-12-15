@@ -5,7 +5,7 @@ description: Prepare for a discovery call with a prospect. Use when the user has
 # Discovery Prep
 
 ## Context
-Before executing, use the bundled reference.md file in this skill's directory — find it by running `find /sessions -name "reference.md" -path "*/skills/discovery-prep/*" 2>/dev/null | head -1` — it contains all required KB content. The files embedded in reference.md are:
+Before executing, read `reference.md` in this skill's folder, next to this file — it contains all required KB content. (If the folder isn't where you are working, as in an installed Claude Cowork plugin, find it with `find /sessions -name "reference.md" -path "*/skills/discovery-prep/*" 2>/dev/null | head -1`.) The files embedded in reference.md are:
 - `operations/discovery-call.md` — call structure, questions, red flags, and follow-up template
 - `services/offerings.md` — service descriptions to identify likely fit
 - `services/ideal-client.md` — ICP profiles to assess prospect fit and spot anti-patterns

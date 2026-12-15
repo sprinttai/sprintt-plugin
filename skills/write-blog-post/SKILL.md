@@ -5,7 +5,7 @@ description: Write a blog post for sprintt.ai. Use when the user asks to write, 
 # Write Blog Post
 
 ## Context
-Before executing, use the bundled reference.md file in this skill's directory — find it by running `find /sessions -name "reference.md" -path "*/skills/write-blog-post/*" 2>/dev/null | head -1` — it contains all required KB content. The files embedded in reference.md are:
+Before executing, read `reference.md` in this skill's folder, next to this file — it contains all required KB content. (If the folder isn't where you are working, as in an installed Claude Cowork plugin, find it with `find /sessions -name "reference.md" -path "*/skills/write-blog-post/*" 2>/dev/null | head -1`.) The files embedded in reference.md are:
 - `marketing/strategy.md` — blog content strategy, SEO approach, and content goals
 - `brand/guidelines.md` — voice, tone, and copy rules
 - `services/offerings.md` — service descriptions to accurately represent what Sprintt does

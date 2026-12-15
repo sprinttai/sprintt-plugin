@@ -1,12 +1,18 @@
 {
   "name": "sprintt",
-  "version": "4.0.0",
-  "description": "Sprintt business OS — proposals, contracts, content, and operations for an AI consulting firm.",
+  "version": "4.0.1",
+  "description": "Sprintt business OS \u2014 proposals, contracts, content, and operations for an AI consulting firm.",
   "author": {
     "name": "Ricardo Ramirez",
     "email": "ricardo@sprintt.ai",
     "url": "https://sprintt.ai"
   },
   "repository": "https://github.com/sprinttai/sprintt-plugin",
-  "keywords": ["consulting", "ai", "proposals", "contracts", "content"]
+  "keywords": [
+    "consulting",
+    "ai",
+    "proposals",
+    "contracts",
+    "content"
+  ]
 }

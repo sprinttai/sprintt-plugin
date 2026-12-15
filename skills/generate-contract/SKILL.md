@@ -5,7 +5,7 @@ description: Generate a consulting contract for a new client. Use when the user 
 # Generate Contract
 
 ## Context
-Before executing, use the bundled reference.md file in this skill's directory — find it by running `find /sessions -name "reference.md" -path "*/skills/generate-contract/*" 2>/dev/null | head -1` — it contains all required KB content. The files embedded in reference.md are:
+Before executing, read `reference.md` in this skill's folder, next to this file — it contains all required KB content. (If the folder isn't where you are working, as in an installed Claude Cowork plugin, find it with `find /sessions -name "reference.md" -path "*/skills/generate-contract/*" 2>/dev/null | head -1`.) The files embedded in reference.md are:
 - `legal/templates/consulting-agreement.md` — standard Consulting Services Agreement (MSA)
 - `legal/templates/design-partner-agreement.md` — Design Partner Agreement for early/discounted clients
 - `legal/templates/sow.md` — SOW template (needed if user proceeds to SOW generation)

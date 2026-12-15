@@ -5,7 +5,7 @@ description: Write a LinkedIn post for Sprintt. Use when the user asks to write,
 # Write LinkedIn Post
 
 ## Context
-Before executing, use the bundled reference.md file in this skill's directory — find it by running `find /sessions -name "reference.md" -path "*/skills/write-linkedin-post/*" 2>/dev/null | head -1` — it contains all required KB content. The files embedded in reference.md are:
+Before executing, read `reference.md` in this skill's folder, next to this file — it contains all required KB content. (If the folder isn't where you are working, as in an installed Claude Cowork plugin, find it with `find /sessions -name "reference.md" -path "*/skills/write-linkedin-post/*" 2>/dev/null | head -1`.) The files embedded in reference.md are:
 - `marketing/strategy.md` — LinkedIn content types, cadence, and goals
 - `brand/guidelines.md` — voice, tone, and copy rules
 - `company/overview.md` — proof points and differentiators to draw from

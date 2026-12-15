@@ -2,7 +2,11 @@
 
 The Sprintt business OS — a Claude Cowork plugin that handles proposals, contracts, content, and operations for an AI consulting firm.
 
-## Installation
+## Use it from any AI tool
+
+The playbooks are plain Markdown. In Claude Code, OpenAI Codex, Gemini or another tool, open this repository and ask for a playbook by name ("follow the generate-proposal playbook"); `AGENTS.md` explains how. The Claude Cowork plugin below is one way to run them, not the only one.
+
+## Installation (Claude Cowork)
 
 ```
 /plugin install sprinttai/sprintt-plugin

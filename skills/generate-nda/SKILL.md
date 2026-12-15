@@ -5,7 +5,7 @@ description: Generate an NDA for a new prospect or client — mutual or one-way.
 # Generate NDA
 
 ## Context
-Before executing, use the bundled reference.md file in this skill's directory — find it by running `find /sessions -name "reference.md" -path "*/skills/generate-nda/*" 2>/dev/null | head -1` — it contains all required KB content. The files embedded in reference.md are:
+Before executing, read `reference.md` in this skill's folder, next to this file — it contains all required KB content. (If the folder isn't where you are working, as in an installed Claude Cowork plugin, find it with `find /sessions -name "reference.md" -path "*/skills/generate-nda/*" 2>/dev/null | head -1`.) The files embedded in reference.md are:
 - `legal/templates/nda.md` — the NDA template (mutual by default)
 - `legal/defaults.md` — standard contractual terms (NDA term, survival period, termination notice, return/destroy window)
 - `company/entity.md` — Sprintt's entity details, address, and signatory
